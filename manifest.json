@@ -1,13 +1,14 @@
 {
-  "name": "حضور و غیاب کلاس ۷۰۱",
-  "short_name": "حضورغیاب ۷۰۱",
+  "name": "حضور و غیاب",
+  "short_name": "حضور و غیاب",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
-  "theme_color": "#101827",
+  "theme_color": "#111827",
+  "description": "سامانه حرفه‌ای و آفلاین مدیریت حضور و غیاب",
   "icons": [
     {
       "src": "icon-192.png",
