@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="سامانه حضور و غیاب کلاس ۷۰۱ دبیرستان امامت">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png">
+<title>حضور و غیاب کلاس ۷۰۱</title>
+<style>
+:root{--bg:#0b1220;--panel:#131f32;--panel2:#1a2940;--line:#293a55;--text:#edf4ff;--muted:#9aabc4;--blue:#62a5ff;--green:#43d6a0;--red:#ff7185;--amber:#ffc66d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:22px max(16px,calc((100% - 1100px)/2));border-bottom:1px solid #ffffff12;background:#0b1220cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#397bd3,#55d9b1);display:grid;place-items:center;font-size:25px;box-shadow:0 8px 25px #397bd344}.brand h1{font-size:19px;margin:0 0 5px}.brand p{margin:0;color:var(--muted);font-size:12px}
+main{max-width:1100px;margin:auto;padding:20px 16px 50px}.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0 14px}.tab,button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:13px;padding:10px 14px;background:var(--panel);color:var(--text);white-space:nowrap}.tab.active,button.primary{background:linear-gradient(135deg,#2875d2,#3b9bca);border-color:transparent}.tab:hover,button:hover{filter:brightness(1.13)}
+.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat,.card{background:linear-gradient(145deg,#17263b,#111c2d);border:1px solid var(--line);border-radius:19px;padding:16px;box-shadow:0 12px 30px #0002}.stat small,.muted{color:var(--muted)}.stat strong{display:block;font-size:27px;margin-top:8px}.stat .ico{font-size:20px;float:left}.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 12px}.section-title h2{font-size:17px;margin:0}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.field{background:#0d1727;color:var(--text);border:1px solid var(--line);padding:11px 12px;border-radius:12px;font:inherit;min-width:0}.field:focus{outline:2px solid #62a5ff66}.toolbar .field{flex:1;min-width:130px}
+.student{display:flex;align-items:center;gap:10px;padding:12px;border-bottom:1px solid #ffffff0d}.student:last-child{border:0}.num{width:30px;height:30px;border-radius:10px;background:#233752;color:#9cc8ff;display:grid;place-items:center;font-size:12px}.student-name{flex:1}.student-name small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.choices{display:flex;gap:5px}.choice{padding:8px 10px;font-size:12px}.choice.present.selected{background:#124b3b;border-color:#2a9e78;color:#a8ffdb}.choice.absent.selected{background:#542535;border-color:#c64e6b;color:#ffc1cd}.choice.late.selected{background:#594321;border-color:#bd8738;color:#ffe0a6}
+.pill{display:inline-block;padding:5px 9px;border-radius:99px;font-size:11px;background:#20324a;color:#b8d5fa}.actions{display:flex;gap:8px;flex-wrap:wrap}.danger{color:#ff9baa;border-color:#713747}.good{color:#8bf0c5}.empty{text-align:center;color:var(--muted);padding:25px}.progress{height:8px;background:#26364d;border-radius:99px;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#4c9dff,#4ad6a4)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:right;padding:11px 8px;border-bottom:1px solid #ffffff12}th{color:#9fb4d0;font-weight:normal}.table-wrap{overflow:auto}.footer{text-align:center;color:#71839e;font-size:11px;padding:24px 0}.notice{background:#192d42;border:1px solid #2d4d70;padding:12px;border-radius:13px;color:#b9d8fa;font-size:12px;line-height:1.9}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}.stat strong{font-size:23px}.student{flex-wrap:wrap}.choices{width:100%;padding-right:40px}.choice{flex:1}.brand h1{font-size:16px}}
+@media print{body{background:white;color:#111}.no-print,header,.tabs{display:none!important}.view{display:none!important}#report.view.active{display:block!important}.card,.stat{background:white;color:#111;border:1px solid #ddd;box-shadow:none}td,th{border-color:#ddd}.muted,small{color:#555}}
+</style></head>
+<body>
+<header><div class="brand"><div class="logo">✓</div><div><h1>حضور و غیاب کلاس ۷۰۱</h1><p>دبیرستان امامت · سازنده: کیارش رضایی</p></div></div></header>
+<main>
+<nav class="tabs no-print">
+<button class="tab active" data-view="dashboard">🏠 داشبورد</button><button class="tab" data-view="attendance">📝 حضور و غیاب</button><button class="tab" data-view="students">👥 دانش‌آموزان</button><button class="tab" data-view="report">📊 گزارش‌ها</button><button class="tab" data-view="settings">⚙️ تنظیمات</button>
+</nav>
+<section id="dashboard" class="view active">
+<div class="section-title"><h2>نمای کلی کلاس</h2><span class="pill" id="todayLabel"></span></div>
+<div class="grid">
+<div class="stat"><span class="ico">👥</span><small>کل دانش‌آموزان</small><strong id="totalStat">۳۴</strong></div>
+<div class="stat"><span class="ico">🟢</span><small>حاضر امروز</small><strong id="presentStat">۰</strong></div>
+<div class="stat"><span class="ico">🔴</span><small>غایب امروز</small><strong id="absentStat">۰</strong></div>
+<div class="stat"><span class="ico">🟠</span><small>تأخیری امروز</small><strong id="lateStat">۰</strong></div>
+</div>
+<div class="card" style="margin-top:14px"><div class="section-title"><h2>وضعیت ثبت امروز</h2><span id="percentLabel" class="pill">۰٪</span></div><div class="progress"><span id="progressBar" style="width:0%"></span></div><p class="muted" id="dashboardHint">هنوز گزارشی برای امروز ثبت نشده است.</p><button class="primary" onclick="showView('attendance')">رفتن به حضور و غیاب ←</button></div>
+<div class="section-title"><h2>آخرین گزارش‌ها</h2></div><div class="card" id="recentBox"><div class="empty">هنوز گزارشی ثبت نشده است.</div></div>
+</section>
+<section id="attendance" class="view">
+<div class="section-title"><h2>ثبت حضور و غیاب</h2><span class="pill">کلاس ۷۰۱</span></div>
+<div class="toolbar"><input id="attDate" class="field" type="date"><input id="studentSearch" class="field" placeholder="جست‌وجوی نام دانش‌آموز…"></div>
+<div class="actions no-print"><button onclick="setAll('present')">همه حاضر</button><button onclick="setAll('absent')">همه غایب</button><button onclick="setAll('late')">همه تأخیری</button><button onclick="clearAttendance()">پاک‌کردن انتخاب‌ها</button></div>
+<div class="card" style="padding:5px;margin-top:12px" id="attendanceList"></div>
+<div class="actions no-print" style="margin-top:14px"><button class="primary" onclick="saveAttendance()">ذخیره گزارش روز</button><button onclick="showView('report')">مشاهده گزارش</button></div>
+</section>
+<section id="students" class="view">
+<div class="section-title"><h2>مدیریت دانش‌آموزان</h2><span class="pill" id="studentCount"></span></div>
+<div class="toolbar"><input id="newStudent" class="field" placeholder="نام و نام خانوادگی دانش‌آموز"><button class="primary" onclick="addStudent()">افزودن دانش‌آموز +</button><input id="manageSearch" class="field" placeholder="جست‌وجو…"></div>
+<div class="card" id="studentList" style="padding:5px"></div>
+</section>
+<section id="report" class="view">
+<div class="section-title"><h2>گزارش‌ها و آمار</h2><span class="pill">آرشیو کلاس</span></div>
+<div class="toolbar no-print"><input id="reportDate" class="field" type="date"><button class="primary" onclick="renderReport()">نمایش گزارش</button><button onclick="exportCSV()">خروجی CSV</button><button onclick="window.print()">چاپ / ذخیره PDF</button></div>
+<div id="reportContent" class="card"></div>
+<div class="section-title"><h2>آمار ماهانه</h2></div><div class="toolbar no-print"><input id="monthPick" class="field" type="month"><button onclick="renderMonthly()">نمایش آمار ماه</button></div><div id="monthlyContent" class="card"></div>
+</section>
+<section id="settings" class="view">
+<div class="section-title"><h2>تنظیمات و پشتیبان‌گیری</h2></div>
+<div class="card"><h3>مدیریت اطلاعات</h3><p class="muted">از اطلاعات کلاس فایل پشتیبان بگیر و در صورت نیاز روی همین دستگاه یا دستگاه دیگری بازیابی کن.</p><div class="actions"><button class="primary" onclick="backup()">دریافت فایل پشتیبان JSON</button><label class="tab">بازیابی پشتیبان<input type="file" id="restoreFile" accept=".json,application/json" hidden onchange="restoreBackup(event)"></label><button class="danger" onclick="resetData()">پاک‌کردن همه اطلاعات</button></div></div>
+<div class="notice" style="margin-top:14px">اطلاعات این نسخه به‌صورت محلی در مرورگر همین دستگاه ذخیره می‌شود. برای همگام‌سازی خودکار بین چند گوشی، بعداً باید پایگاه داده آنلاین اضافه شود. فایل پشتیبان را در جای امن نگه دار.</div>
+<div class="card" style="margin-top:14px"><h3>نصب برنامه</h3><p class="muted">اگر مرورگر گزینه نصب را نشان داد، از منوی مرورگر «Install app» یا «Add to Home screen» را انتخاب کن.</p><button id="installBtn" class="primary" style="display:none" onclick="installApp()">نصب برنامه</button></div>
+</section>
+<div class="footer">ساخته‌شده برای کلاس ۷۰۱ · کیارش رضایی</div>
+</main>
+<script>
+const initialNames=["امیر ارسلان آقاکثیری","محمد صالح اسدی","امین اسمعیل‌پور","سام ایلکا","کارن بهارگرد","امیر محمد پوراسفندیار","محمد آرین تاجری","علیرضا جعفری","آرتین جهان‌افروز","ابوالفضل حاجی‌کندی","امیر علی حسینی","امیر علی خیرالدین","آبتین دادخواه","امیرمحمد دادرس","محمد دوستی","آرتین رجبی","آرمین رجبی","میثاق رشیدی","امیرحسین رصاف","کیارش رضایی","امیرحسین روحانی‌نیا","محمد زینلی","محمد علی سلیمی","رادمان عزیزمحمدی","علیرضا قاسمی","علیرضا قریشیان","طاها قصرانی","بردیا کاشی","بردیا کاکاوند","آریان کماری","علی محمدی‌زاده","آرتین مقدم صابر","محمد حسن منیری","حسین یعقوبی"];
+const KEY="emamat701_v1";let db=load();
+function load(){try{let x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.students)&&x.records)return x}catch(e){}return {students:initialNames.map((name,i)=>({id:i+1,name})),records:{}}}
+function persist(){localStorage.setItem(KEY,JSON.stringify(db));refresh()}
+function fa(n){return Number(n).toLocaleString("fa-IR")}
+function today(){let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+function fmt(d){return d?new Date(d+"T12:00:00").toLocaleDateString("fa-IR"): "—"}
+function showView(id){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("active",x.id===id));document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.view===id));if(id==="report"){renderReport();renderMonthly()}if(id==="students")renderStudents()}
+document.querySelectorAll(".tab[data-view]").forEach(b=>b.onclick=()=>showView(b.dataset.view));
+let dateInput=document.getElementById("attDate");dateInput.value=today();document.getElementById("reportDate").value=today();document.getElementById("monthPick").value=today().slice(0,7);document.getElementById("todayLabel").textContent=fmt(today());
+function statusFor(id,date=dateInput.value){return (db.records[date]||{})[id]||""}
+function renderAttendance(){let q=document.getElementById("studentSearch").value.trim();let list=db.students.filter(s=>s.name.includes(q));document.getElementById("attendanceList").innerHTML=list.map((s,i)=>{let v=statusFor(s.id);return `<div class="student"><span class="num">${fa(i+1)}</span><div class="student-name">${esc(s.name)}<small>${v==="present"?"حاضر":v==="absent"?"غایب":v==="late"?"تأخیری":"هنوز تعیین نشده"}</small></div><div class="choices"><button class="choice present ${v==="present"?"selected":""}" onclick="choose(${s.id},'present')">حاضر</button><button class="choice absent ${v==="absent"?"selected":""}" onclick="choose(${s.id},'absent')">غایب</button><button class="choice late ${v==="late"?"selected":""}" onclick="choose(${s.id},'late')">تأخیر</button></div></div>`}).join("")||'<div class="empty">دانش‌آموزی پیدا نشد.</div>'}
+function choose(id,v){let d=dateInput.value;db.records[d]??={};db.records[d][id]=v;renderAttendance();updateStats()}
+function setAll(v){let d=dateInput.value;db.records[d]??={};db.students.forEach(s=>db.records[d][s.id]=v);renderAttendance();updateStats()}
+function clearAttendance(){if(!confirm("انتخاب‌های این روز پاک شوند؟"))return;delete db.records[dateInput.value];renderAttendance();persist()}
+function saveAttendance(){let d=dateInput.value;db.records[d]??={};persist();alert("گزارش روز ذخیره شد.")}
+function dateCounts(d){let r=db.records[d]||{};return {present:Object.values(r).filter(x=>x==="present").length,absent:Object.values(r).filter(x=>x==="absent").length,late:Object.values(r).filter(x=>x==="late").length,done:Object.keys(r).length}}
+function updateStats(){let c=dateCounts(today());document.getElementById("totalStat").textContent=fa(db.students.length);document.getElementById("presentStat").textContent=fa(c.present);document.getElementById("absentStat").textContent=fa(c.absent);document.getElementById("lateStat").textContent=fa(c.late);let p=db.students.length?Math.round(c.done/db.students.length*100):0;document.getElementById("percentLabel").textContent=fa(p)+"٪";document.getElementById("progressBar").style.width=p+"%";document.getElementById("dashboardHint").textContent=c.done?`${fa(c.done)} نفر از ${fa(db.students.length)} نفر تعیین وضعیت شده‌اند.`:"هنوز گزارشی برای امروز ثبت نشده است.";let dates=Object.keys(db.records).sort().reverse().slice(0,5);document.getElementById("recentBox").innerHTML=dates.length?dates.map(d=>{let x=dateCounts(d);return `<div class="student"><div class="student-name">${fmt(d)}<small>حاضر ${fa(x.present)} · غایب ${fa(x.absent)} · تأخیر ${fa(x.late)}</small></div><button onclick="openDate('${d}')">مشاهده</button></div>`}).join(""):'<div class="empty">هنوز گزارشی ثبت نشده است.</div>'}
+function openDate(d){dateInput.value=d;document.getElementById("reportDate").value=d;showView("attendance");renderAttendance()}
+function renderStudents(){let q=document.getElementById("manageSearch").value||"";let a=db.students.filter(s=>s.name.includes(q));document.getElementById("studentCount").textContent=fa(db.students.length)+" دانش‌آموز";document.getElementById("studentList").innerHTML=a.map(s=>`<div class="student"><div class="student-name">${esc(s.name)}<small>شناسه ${fa(s.id)}</small></div><button onclick="renameStudent(${s.id})">ویرایش</button><button class="danger" onclick="removeStudent(${s.id})">حذف</button><button onclick="profile(${s.id})">سوابق</button></div>`).join("")||'<div class="empty">موردی پیدا نشد.</div>'}
+function addStudent(){let el=document.getElementById("newStudent"),name=el.value.trim();if(!name)return alert("نام دانش‌آموز را وارد کن.");db.students.push({id:Math.max(0,...db.students.map(s=>s.id))+1,name});el.value="";persist();renderStudents()}
+function renameStudent(id){let s=db.students.find(x=>x.id===id),n=prompt("نام جدید:",s.name);if(n&&n.trim()){s.name=n.trim();persist();renderStudents()}}
+function removeStudent(id){let s=db.students.find(x=>x.id===id);if(!confirm(`«${s.name}» از فهرست حذف شود؟`))return;db.students=db.students.filter(x=>x.id!==id);Object.values(db.records).forEach(r=>delete r[id]);persist();renderStudents()}
+function profile(id){let s=db.students.find(x=>x.id===id);let rows=Object.keys(db.records).sort().reverse().filter(d=>db.records[d][id]).map(d=>`${fmt(d)}: ${{present:"حاضر",absent:"غایب",late:"تأخیر"}[db.records[d][id]]}`).join("\n");alert(`سوابق ${s.name}\n\n${rows||"سابقه‌ای ثبت نشده است."}`)}
+function renderReport(){let d=document.getElementById("reportDate").value||today(),r=db.records[d]||{},c=dateCounts(d);let absent=db.students.filter(s=>r[s.id]==="absent"),late=db.students.filter(s=>r[s.id]==="late"),present=db.students.filter(s=>r[s.id]==="present");document.getElementById("reportContent").innerHTML=`<div style="text-align:center"><h2>گزارش حضور و غیاب کلاس ۷۰۱</h2><p>دبیرستان امامت · ${fmt(d)}</p></div><div class="grid"><div class="stat"><small>کل</small><strong>${fa(db.students.length)}</strong></div><div class="stat"><small>حاضر</small><strong class="good">${fa(c.present)}</strong></div><div class="stat"><small>غایب</small><strong style="color:var(--red)">${fa(c.absent)}</strong></div><div class="stat"><small>تأخیری</small><strong style="color:var(--amber)">${fa(c.late)}</strong></div></div><h3>غایبین</h3>${absent.length?absent.map((s,i)=>`<p>${fa(i+1)}. ${esc(s.name)}</p>`).join(""):"<p>غایبی ثبت نشده است.</p>"}<h3>تأخیری‌ها</h3>${late.length?late.map(s=>`<p>• ${esc(s.name)}</p>`).join(""):"<p>موردی ثبت نشده است.</p>"}<p style="text-align:center;margin-top:25px;color:var(--muted)">ارسال شده توسط پنل حضور غیاب<br>سازنده: کیارش رضایی</p>`}
+function renderMonthly(){let m=document.getElementById("monthPick").value||today().slice(0,7),dates=Object.keys(db.records).filter(d=>d.startsWith(m));let html=`<p class="muted">ماه ${m} · ${fa(dates.length)} روز دارای گزارش</p><div class="table-wrap"><table><thead><tr><th>دانش‌آموز</th><th>حضور</th><th>غیبت</th><th>تأخیر</th></tr></thead><tbody>`;db.students.forEach(s=>{let c={present:0,absent:0,late:0};dates.forEach(d=>{let v=db.records[d][s.id];if(c[v]!==undefined)c[v]++});html+=`<tr><td>${esc(s.name)}</td><td>${fa(c.present)}</td><td>${fa(c.absent)}</td><td>${fa(c.late)}</td></tr>`});document.getElementById("monthlyContent").innerHTML=html+"</tbody></table></div>"}
+function exportCSV(){let d=document.getElementById("reportDate").value||today(),r=db.records[d]||{};let rows=[["نام","وضعیت"],...db.students.map(s=>[s.name,({present:"حاضر",absent:"غایب",late:"تأخیر"})[r[s.id]]||"ثبت‌نشده"])];let csv="\ufeff"+rows.map(x=>x.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(",")).join("\n");download(new Blob([csv],{type:"text/csv;charset=utf-8"}),`report-${d}.csv`)}
+function backup(){download(new Blob([JSON.stringify(db,null,2)],{type:"application/json"}),"emamat701-backup.json")}
+function restoreBackup(e){let f=e.target.files[0];if(!f)return;let rd=new FileReader();rd.onload=()=>{try{let x=JSON.parse(rd.result);if(!Array.isArray(x.students)||!x.records)throw 0;if(confirm("اطلاعات فعلی با پشتیبان جایگزین شود؟")){db=x;persist();renderStudents();renderAttendance();alert("بازیابی انجام شد.")}}catch(err){alert("فایل پشتیبان معتبر نیست.")}};rd.readAsText(f)}
+function resetData(){if(confirm("همه سوابق و تغییرات پاک و فهرست اولیه بازگردانی شود؟")){localStorage.removeItem(KEY);db={students:initialNames.map((name,i)=>({id:i+1,name})),records:{}};persist();renderAttendance();renderStudents()}}
+function download(blob,name){let a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+document.getElementById("studentSearch").addEventListener("input",renderAttendance);document.getElementById("manageSearch").addEventListener("input",renderStudents);dateInput.addEventListener("change",renderAttendance);
+function refresh(){updateStats();renderAttendance();renderStudents();renderReport();renderMonthly()}
+let deferredPrompt;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;document.getElementById("installBtn").style.display="inline-block"});async function installApp(){if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null}}
+if("serviceWorker"in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./service-worker.js").catch(()=>{});
+refresh();
+</script></body></html>
