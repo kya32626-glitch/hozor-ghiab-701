@@ -1,0 +1,2 @@
+خط زیر را دقیقاً بعد از <script src="app.js"></script> در index.html اضافه کن:
+<script src="attendance-enhancements.js"></script>
